@@ -1,0 +1,9 @@
+
+PROJECT URL:		 import { createClient } from '@supabase/supabase-js'
+			const supabaseUrl = 'https://wbyntysqatwjlgjuhzxi.supabase.co'
+			const supabaseKey = process.env.SUPABASE_KEY
+			const supabase = createClient(supabaseUrl, supabaseKey)
+
+publishable key:	sb_publishable_Y3fW6Qt7_1iHP_btb_rlHQ_8naxYins
+
+APY KEYS (anon public): eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndieW50eXNxYXR3amxnanVoenhpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU1NjYxNTksImV4cCI6MjExMTE0MjE1OX0.NwshJPMExQe3fEnwE25SXyBBdKwjfjxu4EoFTIfchNU
